@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professional experience · Fleurine Jaegler</title>
+<meta name="description" content="Data science at a CentraleSupélec industry chair, research at CEA, inventory analytics at VYV Équipement Médical.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Public+Sans:ital,wght@0,300..700;1,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+
+  <aside class="side">
+    <p class="brand"><a href="index.html">Fleurine<br>Jaegler</a></p>
+    <p class="brand-role">Machine learning<br>CentraleSupélec · UC&nbsp;Berkeley<br>Berkeley, California</p>
+    <ul class="nav">
+      <li><a href="index.html">home</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="background.html">academic background</a></li>
+      <li><a href="experience.html" class="here">professional experience</a></li>
+      <li class="group">elsewhere</li>
+      <li><a class="out" href="https://github.com/fleurinejaegler">github</a></li>
+      <li><a class="out" href="https://linkedin.com/in/fleurine-jaegler">linkedin</a></li>
+      <li><a class="out" href="Fleurine_Jaegler_CV.pdf">resume (pdf)</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <p class="crumbs"><a href="index.html">home</a> / professional experience</p>
+
+    <h1 class="ptitle">Professional experience</h1>
+
+    <section class="block">
+      <div class="content">
+        <h2>Data Science Intern</h2>
+        <p class="stack" style="margin-bottom:14px">
+          CentraleSupélec Industry Chair with L'Oréal, Safran and Saint-Gobain · June – August 2026
+        </p>
+        <p>
+          Built a 14-KPI decision-support cost model in Python for reusable pallets and containers,
+          using the three partners' own operational data. Sensitivity analysis identified buy-back
+          price as the dominant cost driver, at 60% of reference cost, and showed that ranking held
+          across six scenarios from a 10% to a 70% loss rate.
+        </p>
+        <p>
+          I then extended the model into a decision copilot: an agent making tool calls into the
+          cost functions, retrieval over EU packaging regulation with citations, and guardrails that
+          check every figure it states against what the tool actually returned. Shipped through a
+          FastAPI interface and an MCP server, with Docker, CI/CD and Langfuse tracing.
+        </p>
+        <p>
+          Alongside the modelling: designing the data-collection tools, mapping the process flows,
+          and presenting the results to each partner.
+        </p>
+        <div class="linkrow"><a href="projects.html#copilot">More on the copilot</a></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="content">
+        <h2>Research Assistant</h2>
+        <p class="stack" style="margin-bottom:14px">
+          CEA, French Atomic Energy Commission, with CentraleSupélec · January – June 2026
+        </p>
+        <p>
+          Routing under physical constraints, where the risk field is unknown and expensive to
+          measure. A Gaussian-process surrogate stands in for the physical simulation and UCB
+          acquisition decides where each expensive run is worth spending, which turns a problem of
+          thousands of candidate positions into a handful of simulations.
+        </p>
+        <p>
+          The routing itself became an A* search over the learned risk field, returning optimal
+          constrained paths in under ten seconds. Training ran on the laboratory's SLURM cluster.
+        </p>
+        <div class="linkrow">
+          <a href="projects.html#routing">Try the interactive demo</a>
+          <a href="https://github.com/fleurinejaegler/Optimal-Routing-under-Blast-Exposure-Constraints">Read the report</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="content">
+        <h2>Data Analyst</h2>
+        <p class="stack" style="margin-bottom:14px">
+          VYV Équipement Médical, French medical equipment distributor · September 2025 – January 2026
+        </p>
+        <p>
+          A nine-module Python and SQL pipeline over 4,411 article-by-agency pairs across 61
+          agencies and 242 depots, replacing a manual spreadsheet process that could not keep up
+          with the catalogue.
+        </p>
+        <p>
+          The analysis found 56% of inventory sitting above the three-month coverage threshold and
+          only 18% in the healthy three-to-six-month band, which came to roughly EUR 300k of
+          recoverable working capital within EUR 4.5M of national stock. The dashboard that came out
+          of it put coverage ratios and tied-up capital per agency in front of the supply chain team
+          every day.
+        </p>
+        <div class="readout">
+          <div><span class="v">EUR 300k</span><span class="k">recoverable working capital identified</span></div>
+          <div><span class="v">242</span><span class="k">depots in scope</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="closing">
+      <p class="big">Looking for machine learning research and engineering roles from June 2027.</p>
+      <div class="cta">
+        <a class="primary" href="projects.html">See the projects</a>
+        <a href="Fleurine_Jaegler_CV.pdf">Resume</a>
+        <a href="mailto:fleurine_jaegler@berkeley.edu">Get in touch</a>
+      </div>
+    </div>
+
+  </main>
+</div>
+</body>
+</html>

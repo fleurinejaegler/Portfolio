@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Fleurine Jaegler</title>
+<meta name="description" content="Blast-aware routing, on-device drowsiness detection, safety-aware walking routes, headline ranking, retrieval with citations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Public+Sans:ital,wght@0,300..700;1,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+
+  <aside class="side">
+    <p class="brand"><a href="index.html">Fleurine<br>Jaegler</a></p>
+    <p class="brand-role">Machine learning<br>CentraleSupélec · UC&nbsp;Berkeley<br>Berkeley, California</p>
+    <ul class="nav">
+      <li><a href="index.html">home</a></li>
+      <li><a href="projects.html" class="here">projects</a></li>
+      <li><a href="background.html">academic background</a></li>
+      <li><a href="experience.html">professional experience</a></li>
+      <li class="group">elsewhere</li>
+      <li><a class="out" href="https://github.com/fleurinejaegler">github</a></li>
+      <li><a class="out" href="https://linkedin.com/in/fleurine-jaegler">linkedin</a></li>
+      <li><a class="out" href="Fleurine_Jaegler_CV.pdf">resume (pdf)</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <p class="crumbs"><a href="index.html">home</a> / projects</p>
+
+    <h1 class="ptitle">Projects</h1>
+    <section class="block" id="routing">
+      <div class="content">
+        <h2>Blast-aware routing</h2>
+        <p>
+          CEA, the French Atomic Energy Commission, with CentraleSupélec. A device is found
+          somewhere in a neighbourhood and has to reach a disposal site. The route should minimise
+          what a detonation along the way would expose, weighted by how critical each building is —
+          but that danger field is only known through simulations costing hours apiece.
+        </p>
+
+        <a class="demo-link"
+           href="https://fleurinejaegler.github.io/Optimal-Routing-under-Blast-Exposure-Constraints/demo/?seed=94397">
+          <img src="media/routing-demo.jpg" alt="The routing demo: a synthetic neighbourhood with buildings weighted by how critical they are, beside the estimated danger, uncertainty and acquisition maps.">
+          <span class="overlay">Open the interactive demo</span>
+        </a>
+        <p class="media-caption">
+          Six guided steps. Place the device, then let the surrogate choose where to simulate next.
+          The three small maps are the estimated danger, the model's uncertainty about it, and the
+          acquisition score that picks the next run — the uncertainty collapses around the places
+          that matter and stays high where nobody will walk.
+        </p>
+
+        <p style="margin-top:18px">
+          A Gaussian-process surrogate stands in for the physical simulation, UCB acquisition
+          decides where the next expensive run is worth spending, and the route itself becomes an A*
+          search over the resulting risk field. Buildings are weighted by how critical they are, so
+          the objective is not distance but exposure.
+        </p>
+
+        <div class="readout">
+          <div><span class="v">A*</span><span class="k">constrained search over the learned field</span></div>
+          <div><span class="v">UCB</span><span class="k">acquisition choosing each simulation</span></div>
+          <div><span class="v">&lt; 10 s</span><span class="k">to an optimal constrained route</span></div>
+        </div>
+
+        <div class="linkrow">
+          <a href="https://fleurinejaegler.github.io/Optimal-Routing-under-Blast-Exposure-Constraints/demo/?seed=94397">Open the demo</a>
+          <a href="https://github.com/fleurinejaegler/Optimal-Routing-under-Blast-Exposure-Constraints">Report and code</a>
+          <span class="stack">Gaussian processes · Bayesian optimization · SLURM / HPC · Python</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="drowsy">
+      <div class="content">
+        <h2>Drowsy AI — detection that never leaves the device</h2>
+        <p>
+          ASUS Local AI Hackathon, 24 hours, team of four. A wearable that notices a driver falling
+          asleep and says so, without sending a single frame anywhere.
+        </p>
+
+        <div class="media">
+          <video muted loop playsinline controls preload="metadata"
+                 poster="media/drowsy-ai.jpg" data-autoplay>
+            <source src="media/drowsy-ai.mp4" type="video/mp4">
+          </video>
+        </div>
+        <p class="media-caption">demo video</p>
+
+        <p style="margin-top:18px">
+          Heart-rate variability from a smartwatch and facial video feed gradient-boosting and
+          GRU/TCN models. Deterministic rules decide whether to alert; a local Llama 3.2 3B model,
+          running through Ollama, explains why. The language model advises, it never triggers — the
+          decision stays with rules a person can read.
+        </p>
+        <p>
+          Validated with participant-separated folds across 19 drivers and 35 sessions, so no driver
+          sits on both sides of a split.
+        </p>
+
+        <div class="readout">
+          <div><span class="v">513 ms</span><span class="k">signal to alert, end to end</span></div>
+          <div><span class="v">0</span><span class="k">network calls</span></div>
+          <div><span class="v">24 h</span><span class="k">from idea to working prototype</span></div>
+        </div>
+
+        <div class="linkrow">
+          <a href="https://github.com/fleurinejaegler/DrozyAI">Repository</a>
+          <span class="stack">Python · Ollama · scikit-learn · edge inference</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="calm">
+      <div class="content">
+        <h2>Cal'm — the fastest way home, next to the safer one</h2>
+        <p>
+          Google hackathon, finalist, team project. A walking app for students at night that refuses
+          to pretend there is one right answer.
+        </p>
+
+        <div class="media">
+          <video muted loop playsinline controls preload="metadata"
+                 poster="media/calm.jpg" data-autoplay>
+            <source src="media/calm.mp4" type="video/mp4">
+          </video>
+        </div>
+        <p class="media-caption">demo video</p>
+
+        <p style="margin-top:18px">
+          A* over OpenStreetMap graphs with edge costs weighted by street lighting, help points and
+          incident data, so the detour's real price in minutes is visible rather than assumed. A
+          language model handles only the translation from a plain sentence into structured input —
+          it is nowhere near the routing.
+        </p>
+        <p>
+          The hard part was never the search. Deciding how many extra minutes a lit street is worth
+          is a judgement call, and the app shows both routes instead of hiding it inside a cost
+          function.
+        </p>
+
+        <div class="linkrow">
+          <span class="stack">Python · FastAPI · osmnx · JavaScript</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="headlineiq">
+      <div class="content">
+        <h2>HeadlineIQ — ranking headlines by click-through rate</h2>
+        <p>
+          UC Berkeley, IEOR 242A, team of five. My part was the modelling and the choice of final
+          model. Fine-tuned DistilBERT on the Upworthy A/B archive to predict which of two headlines
+          earns more clicks, against logistic-regression, CatBoost and TF-IDF ridge baselines, with
+          every score calibrated into a win probability so it can feed a publish-or-test decision.
+        </p>
+        <p>
+          The archive's own split left 94% of test stories already present in training. I rebuilt
+          the split at story level before reporting a single number.
+        </p>
+        <div class="readout">
+          <div><span class="v">62.4%</span><span class="k">pairwise accuracy, held-out stories</span></div>
+          <div><span class="v">81%</span><span class="k">noise ceiling on this task</span></div>
+          <div><span class="v">60%</span><span class="k">best non-transformer baseline</span></div>
+        </div>
+        <div class="linkrow"><span class="stack">PyTorch · Hugging Face · CatBoost</span></div>
+      </div>
+    </section>
+
+    <section class="block" id="rag">
+      <div class="content">
+        <h2>Document Q&amp;A — retrieval with citations you can check</h2>
+        <p>
+          A personal project, built end to end. Header-based chunking with a size fallback,
+          all-MiniLM-L6-v2 embeddings in ChromaDB, top-3 retrieval, and a prompt that will not
+          answer without naming its source. Interactions log to JSONL, so the benchmark can be
+          re-run against real questions rather than invented ones.
+        </p>
+        <p>
+          Auditing the chunks against the embedding model's 256-token window showed 134 of them were
+          being silently truncated before they were ever embedded.
+        </p>
+        <div class="readout">
+          <div><span class="v">0.89</span><span class="k">SourceHitRate@3, 18-question benchmark</span></div>
+          <div><span class="v">468</span><span class="k">chunks over 55 documents</span></div>
+        </div>
+        <div class="linkrow">
+          <a href="https://github.com/fleurinejaegler/DOCUMENT-Q-A-APP-WITH-RAG">Repository</a>
+          <span class="stack">Python · sentence-transformers · ChromaDB · Streamlit</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="copilot">
+      <div class="content">
+        <h2>Circular-economy decision copilot</h2>
+        <p>
+          CentraleSupélec Industry Chair, with L'Oréal, Safran and Saint-Gobain. A 14-KPI cost model
+          for reusable pallets and containers, built from the three partners' own data. Sensitivity
+          analysis found buy-back price to be the dominant driver, and the ranking held in every
+          scenario tested.
+        </p>
+        <p>
+          I then wrapped the model in an agent: tool calls into the cost functions, retrieval over
+          EU packaging regulation with citations, and guardrails that check any figure the model
+          states against what the tool actually returned.
+        </p>
+        <div class="readout">
+          <div><span class="v">60%</span><span class="k">of reference cost traced to one driver</span></div>
+          <div><span class="v">6</span><span class="k">scenarios, 10% to 70% loss rate, same ranking</span></div>
+        </div>
+        <div class="linkrow"><span class="stack">FastAPI · MCP server · Docker · GitHub Actions · Langfuse</span></div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="content">
+        <h2>Also built</h2>
+
+        <div class="small-proj">
+          <div class="tag">finalist · Nov 2026</div>
+          <div class="txt">Know Your Building — Mistral AI and Elastic hackathon, team of three.
+            <span>I built the data backend: San Francisco open housing records ingested and
+            normalised into a searchable index, behind an assistant that answers a tenant's
+            questions about their own building.
+            <a href="https://github.com/fleurinejaegler/Hackathon_MistralAI">Repository</a></span>
+          </div>
+        </div>
+
+        <div class="small-proj">
+          <div class="tag">EUR 300k identified</div>
+          <div class="txt">Inventory decisions at VYV Équipement Médical.
+            <span>A nine-module Python and SQL pipeline over 4,411 article-by-agency pairs across 61
+            agencies and 242 depots, replacing a manual spreadsheet process, with a dashboard the
+            supply chain team used daily.</span>
+          </div>
+        </div>
+
+        <div class="small-proj">
+          <div class="tag">83.3% accuracy</div>
+          <div class="txt">Parkinson's screening from drawings and voice.
+            <span>Logistic regression, random forest, SVM and MLP benchmarked with 5-fold
+            cross-validation, deployed as a live-prediction app. A research prototype, not a
+            diagnostic tool.</span>
+          </div>
+        </div>
+
+        <div class="small-proj">
+          <div class="tag">AUC 0.88</div>
+          <div class="txt">High-dimensional biomarker classification — Institut Pasteur.
+            <span>Random forest on an 805-donor, 560-feature immune panel, with Benjamini-Hochberg
+            controlling false discoveries across more than 560 hypothesis tests.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="closing">
+      <p class="big">The rest is on GitHub.</p>
+      <div class="cta">
+        <a class="primary" href="https://github.com/fleurinejaegler">github.com/fleurinejaegler</a>
+        <a href="mailto:fleurine_jaegler@berkeley.edu">Get in touch</a>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script>
+// Clips play while on screen and pause when they leave. Controls stay available either way.
+(function () {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.play().catch(function(){}); }
+      else { e.target.pause(); }
+    });
+  }, { threshold: 0.4 });
+  document.querySelectorAll('video[data-autoplay]').forEach(function (v) { io.observe(v); });
+})();
+</script>
+</body>
+</html>

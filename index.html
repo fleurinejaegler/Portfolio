@@ -1,322 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project Portfolio - Fleurine Jaegler</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: #f5f5f5;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            background: white;
-        }
-
-        header {
-            margin-bottom: 40px;
-            padding-bottom: 20px;
-            border-bottom: 3px solid #2c3e50;
-        }
-
-        h1 {
-            font-size: 2.5em;
-            color: #2c3e50;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            font-size: 1.2em;
-            color: #555;
-            margin-bottom: 15px;
-        }
-
-        .intro {
-            font-size: 1.1em;
-            color: #666;
-            font-style: italic;
-        }
-
-        .project {
-            margin: 40px 0;
-            page-break-inside: avoid;
-        }
-
-        .project h2 {
-            font-size: 1.8em;
-            color: #2c3e50;
-            margin-bottom: 10px;
-            margin-top: 30px;
-            border-left: 5px solid #3498db;
-            padding-left: 15px;
-        }
-
-        .project-meta {
-            background: #ecf0f1;
-            padding: 12px 15px;
-            border-radius: 4px;
-            margin-bottom: 15px;
-            font-size: 0.95em;
-        }
-
-        .project-meta strong {
-            color: #2c3e50;
-        }
-
-        h3 {
-            font-size: 1.3em;
-            color: #34495e;
-            margin-top: 20px;
-            margin-bottom: 10px;
-        }
-
-        ul {
-            margin-left: 20px;
-            margin-bottom: 15px;
-        }
-
-        li {
-            margin-bottom: 8px;
-            line-height: 1.5;
-        }
-
-        p {
-            margin-bottom: 15px;
-            text-align: justify;
-        }
-
-        .divider {
-            height: 2px;
-            background: #ecf0f1;
-            margin: 50px 0;
-        }
-
-        footer {
-            margin-top: 50px;
-            padding-top: 20px;
-            border-top: 2px solid #ecf0f1;
-            text-align: center;
-            color: #7f8c8d;
-            font-size: 0.95em;
-        }
-
-        .editable {
-            min-height: 20px;
-            padding: 5px;
-            cursor: text;
-            transition: background-color 0.2s;
-        }
-
-        .editable:hover {
-            background-color: #f9f9f9;
-        }
-
-        .editable:focus {
-            background-color: #fffacd;
-            outline: 2px solid #3498db;
-            outline-offset: 2px;
-        }
-
-        @media print {
-            body {
-                background: white;
-            }
-            .container {
-                max-width: 100%;
-                margin: 0;
-                padding: 0;
-            }
-            .project {
-                page-break-inside: avoid;
-            }
-            .editable:hover,
-            .editable:focus {
-                background-color: white;
-                outline: none;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fleurine Jaegler — machine learning</title>
+<meta name="description" content="Machine learning. CentraleSupélec and UC Berkeley. Blast-aware routing, on-device inference, retrieval you can check.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..500&family=Public+Sans:ital,wght@0,300..700;1,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body contenteditable="true">
-    <div class="container">
-        <header>
-            <h1 class="editable">Project Portfolio</h1>
-            <div class="subtitle editable"><strong>Fleurine Jaegler</strong> • AI & Optimization Engineer</div>
-            <div class="subtitle editable">GitHub: github.com/fleurinejaegler</div>
-            <p class="intro editable">A selection of my most impactful projects spanning full-stack development, supply chain optimization, and machine learning.</p>
-        </header>
+<body>
+<div class="shell">
 
-        <div class="project">
-            <h2 class="editable">1. VYV Équipement Médical — Inventory Optimization</h2>
-            <div class="project-meta">
-                <div><strong>Role:</strong> <span class="editable">Supply Chain Analytics & Optimization</span></div>
-                <div><strong>Impact:</strong> <span class="editable">Identified EUR 300k in recoverable working capital across 61 agencies</span></div>
-            </div>
+  <aside class="side">
+    <p class="brand"><a href="index.html">Fleurine<br>Jaegler</a></p>
+    <p class="brand-role">Machine learning<br>CentraleSupélec · UC&nbsp;Berkeley<br>Berkeley, California</p>
+    <ul class="nav">
+      <li><a href="index.html" class="here">home</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="background.html">academic background</a></li>
+      <li><a href="experience.html">professional experience</a></li>
+      <li class="group">elsewhere</li>
+      <li><a class="out" href="https://github.com/fleurinejaegler">github</a></li>
+      <li><a class="out" href="https://linkedin.com/in/fleurine-jaegler">linkedin</a></li>
+      <li><a class="out" href="Fleurine_Jaegler_CV.pdf">resume (pdf)</a></li>
+    </ul>
+  </aside>
 
-            <h3 class="editable">Overview</h3>
-            <p class="editable">Analyzed 4,411 article-by-agency inventory pairs across 61 agencies and 242 depots. Built Python/SQL data pipeline and custom dashboard to visualize stock levels, turnover rates, and distribution inefficiencies.</p>
+  <main class="main">
 
-            <h3 class="editable">Technical Stack</h3>
-            <ul>
-                <li class="editable">Python: ETL pipeline for data extraction and analysis</li>
-                <li class="editable">SQL: Complex queries for multi-level inventory analysis</li>
-                <li class="editable">Custom Python Dashboard: Real-time visualization of depot-level stock positions</li>
-                <li class="editable">Optimization Analysis: Sensitivity analysis identifying cost drivers</li>
-            </ul>
-
-            <h3 class="editable">Key Achievement</h3>
-            <p class="editable">Sensitivity analysis ranked inventory imbalances as the primary cost driver, enabling targeted working capital optimization across the depot network.</p>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="project">
-            <h2 class="editable">2. Happy Meet — Full-Stack Social Networking App</h2>
-            <div class="project-meta">
-                <div><strong>Role:</strong> <span class="editable">Full-Stack Developer</span></div>
-                <div><strong>Type:</strong> <span class="editable">Social networking platform with geospatial features</span></div>
-            </div>
-
-            <h3 class="editable">Core Features</h3>
-            <ul>
-                <li class="editable">User Authentication: Secure login with Django authentication middleware</li>
-                <li class="editable">Friend Relationships: Bidirectional friend connections with relationship management</li>
-                <li class="editable">Post Feed: Full CRUD operations for content creation and sharing</li>
-                <li class="editable">Advanced Search: Filter and discover users by interests</li>
-                <li class="editable">Interactive Mapbox Maps: Three distinct views (Friends Map, Professional Map, Suggestions Map)</li>
-            </ul>
-
-            <h3 class="editable">Technology Stack</h3>
-            <ul>
-                <li class="editable">Backend: Django framework with custom middleware and ORM models</li>
-                <li class="editable">Frontend: Bootstrap-based responsive UI</li>
-                <li class="editable">Mapping: Mapbox API for geospatial visualization</li>
-                <li class="editable">Database: Relational schema with optimized queries</li>
-                <li class="editable">DevOps: Clean migrations, seeded demo data, environment configuration</li>
-            </ul>
-
-            <h3 class="editable">Highlights</h3>
-            <p class="editable">Demonstrates full-stack capabilities from database design through frontend UX. Features real-time geospatial visualization with Mapbox and production-ready authentication.</p>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="project">
-            <h2 class="editable">3. Parkinson's Screening — Machine Learning Classification</h2>
-            <div class="project-meta">
-                <div><strong>Role:</strong> <span class="editable">ML Engineer</span></div>
-                <div><strong>Performance:</strong> <span class="editable">83.3% held-out test accuracy</span></div>
-            </div>
-
-            <h3 class="editable">Overview</h3>
-            <p class="editable">Developed a machine learning system to screen for Parkinson's disease using hand-drawn spirals and voice measurements. Implemented multiple classification algorithms and deployed as a live-prediction web application.</p>
-
-            <h3 class="editable">Technical Approach</h3>
-            <ul>
-                <li class="editable">Feature Engineering: Extracted diagnostic features from spiral drawings and voice recordings</li>
-                <li class="editable">Model Comparison: Logistic Regression, Random Forest, SVM, Multi-Layer Perceptron</li>
-                <li class="editable">Validation: Cross-validation with held-out test set evaluation</li>
-                <li class="editable">Deployment: Live-prediction web application for real-time screening</li>
-            </ul>
-
-            <h3 class="editable">Tools & Libraries</h3>
-            <ul>
-                <li class="editable">scikit-learn: Model training and cross-validation</li>
-                <li class="editable">pandas: Data processing and feature engineering</li>
-                <li class="editable">Python: Complete ML pipeline from data loading to deployment</li>
-            </ul>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="project">
-            <h2 class="editable">4. DrozyAI — On-Device Drowsiness Detection with LLM Advisor</h2>
-            <div class="project-meta">
-                <div><strong>Role:</strong> <span class="editable">Co-builder (team of four, ASUS Local AI Hackathon, 24 h); original idea</span></div>
-                <div><strong>Performance:</strong> <span class="editable">513 ms end-to-end time-to-alert, fully on-device</span></div>
-            </div>
-
-            <h3 class="editable">Overview</h3>
-            <p class="editable">An offline driver-safety system that fuses smartwatch heart-rate variability (RMSSD) with facial video to detect drowsiness. A local LLM (Llama 3.2 3B via Ollama) explains each alert, while deterministic rules decide the action, so the model never controls safety-critical decisions.</p>
-
-            <h3 class="editable">Technical Approach</h3>
-            <ul>
-                <li class="editable">Multimodal fusion: gradient boosting baseline and GRU/TCN sequence models over watch and video features</li>
-                <li class="editable">Advisor design: rule-based action selection, with the LLM producing structured JSON explanations and a fallback if it fails</li>
-                <li class="editable">Evaluation: participant-separated 5-fold cross-validation across 19 drivers and 35 sessions, to avoid leakage between a driver's train and test data</li>
-            </ul>
-
-            <h3 class="editable">Stack</h3>
-            <ul>
-                <li class="editable">Python, Ollama, scikit-learn, Garmin Connect companion (HTTPS), iOS relay app</li>
-            </ul>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="project">
-            <h2 class="editable">5. Cal'm — Safe Route Home (Safety-Aware Walking Routes)</h2>
-            <div class="project-meta">
-                <div><strong>Role:</strong> <span class="editable">Team project, hackathon prototype [ton rôle précis]</span></div>
-                <div><strong>Type:</strong> <span class="editable">Night-time walking app for UC Berkeley students</span></div>
-            </div>
-
-            <h3 class="editable">Overview</h3>
-            <p class="editable">A walking-route app that answers a simple question: the fastest route is not always the safest. It computes a route using open data on street lighting, nearby help points and late-night activity, and explains why it chose it.</p>
-
-            <h3 class="editable">Technical Approach</h3>
-            <ul>
-                <li class="editable">Walking graph built from OpenStreetMap with per-segment safety features (lighting, POIs, crime and 311 data)</li>
-                <li class="editable">A* routing with a safety-aware cost, returning an explained alternative to the fastest path</li>
-                <li class="editable">Gemini used only to translate between text and structured inputs, never to compute routes or scores</li>
-            </ul>
-
-            <h3 class="editable">Stack</h3>
-            <ul>
-                <li class="editable">Python, FastAPI, osmnx, Gemini API, Render deployment, JavaScript frontend</li>
-            </ul>
-        </div>
-
-        <div class="divider"></div>
-
-        <div class="project">
-            <h2 class="editable">6. Circular-Economy Decision Copilot — LLM Agent for Packaging Decisions</h2>
-            <div class="project-meta">
-                <div><strong>Role:</strong> <span class="editable">Sole developer (personal project, extending an internship cost model)</span></div>
-                <div><strong>Status:</strong> <span class="editable">Code not public (built on partner data)</span></div>
-            </div>
-
-            <h3 class="editable">Overview</h3>
-            <p class="editable">An LLM assistant that lets users ask what-if questions about packaging cost decisions in plain language, and returns answers grounded in a cost model rather than in the model's own arithmetic.</p>
-
-            <h3 class="editable">Technical Approach</h3>
-            <ul>
-                <li class="editable">Cost model exposed as a FastAPI service, called by an agent through tool calling</li>
-                <li class="editable">Retrieval over public regulatory documents, with source citations</li>
-                <li class="editable">Evaluation set and guardrails that check every figure against tool outputs</li>
-            </ul>
-
-            <h3 class="editable">Stack</h3>
-            <ul>
-                <li class="editable">Python, FastAPI, LangChain, embeddings and vector search, Docker, GitHub Actions, Langfuse tracing</li>
-            </ul>
-        </div>
-
-        <footer>
-            <p class="editable">All projects are open source and available on GitHub at <strong>github.com/fleurinejaegler</strong></p>
-        </footer>
+    <h1 class="plede">
+      Engineering diploma in computer science and applied mathematics from CentraleSupélec,
+      finishing a Master of Analytics at UC Berkeley in May 2027.
+    </h1>
+    <p class="plede">
+      Looking for machine learning research and engineering roles from June 2027.<br>
+      <a href="mailto:fleurine_jaegler@berkeley.edu">fleurine_jaegler@berkeley.edu</a>
+    </p>
+    <div class="cta">
+      <a class="primary" href="projects.html">See the projects</a>
+      <a href="Fleurine_Jaegler_CV.pdf">Resume</a>
+      <a href="mailto:fleurine_jaegler@berkeley.edu">Get in touch</a>
     </div>
+
+    <section class="block">
+      <div class="content">
+        <h2>Blast-aware routing</h2>
+        <p>
+          A device is found somewhere in a neighbourhood and has to reach a disposal site. The
+          route should minimise what a detonation along the way would expose, weighted by how
+          critical each building is — but that danger field is only known through simulations
+          costing hours apiece. A Gaussian-process surrogate learns it from a handful of runs
+          chosen by UCB acquisition, and A* routes over what it has learned.
+        </p>
+
+        <a class="demo-link"
+           href="https://fleurinejaegler.github.io/Optimal-Routing-under-Blast-Exposure-Constraints/demo/?seed=94397">
+          <img src="media/routing-demo.jpg" alt="The routing demo: a synthetic neighbourhood with buildings weighted by how critical they are, beside the estimated danger, uncertainty and acquisition maps.">
+          <span class="overlay">Open the interactive demo</span>
+        </a>
+        <p class="media-caption">
+          Six guided steps. Place the device, then let the surrogate choose where to simulate next.
+          The three small maps are the estimated danger, the model's uncertainty about it, and the
+          acquisition score that picks the next run.
+        </p>
+
+        <div class="linkrow">
+          <a href="projects.html#routing">Read about the project</a>
+          <a href="projects.html">See other projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="content">
+        <h3>Things I have shipped something with</h3>
+        <div class="rows">
+          <div class="rowitem"><div class="when">languages</div><div class="what">Python, SQL, R</div></div>
+          <div class="rowitem"><div class="when">modelling</div><div class="what">PyTorch, Hugging Face Transformers, scikit-learn, CatBoost, Gaussian processes, Bayesian optimization</div></div>
+          <div class="rowitem"><div class="when">llm systems</div><div class="what">Retrieval-augmented generation, fine-tuning, agents and tool calling, MCP, ChromaDB, Ollama, Langfuse</div></div>
+          <div class="rowitem"><div class="when">engineering</div><div class="what">FastAPI, Docker, GitHub Actions, Streamlit, SLURM and HPC, Git</div></div>
+          <div class="rowitem"><div class="when">spoken</div><div class="what">French (native), English (C2, Cambridge), German (B2, Goethe)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="closing">
+      <p class="big">Looking for machine learning research and engineering roles from June 2027.</p>
+      <div class="linkrow">
+        <a href="mailto:fleurine_jaegler@berkeley.edu">fleurine_jaegler@berkeley.edu</a>
+        <a href="https://github.com/fleurinejaegler">github.com/fleurinejaegler</a>
+        <a href="https://linkedin.com/in/fleurine-jaegler">linkedin.com/in/fleurine-jaegler</a>
+      </div>
+    </div>
+
+  </main>
+</div>
 </body>
 </html>
